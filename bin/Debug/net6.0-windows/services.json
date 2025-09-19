@@ -1,0 +1,562 @@
+[
+  {
+    "Nome Script": "findTOA01",
+    "Descrição": "Contabilidade",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.200.195",
+    "Console log": "\\\\findTOA01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOA02",
+    "Descrição": "Financeiro",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.200.196",
+    "Console log": "\\\\findTOA02.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOA03",
+    "Descrição": "RH",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.200.197",
+    "Console log": "\\\\findTOA03.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOA04",
+    "Descrição": "Compras",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.200.209",
+    "Console log": "\\\\findTOA04.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOA05",
+    "Descrição": "PCE",
+    "Serviços": "PCE",
+    "Ip Servidor": "192.168.200.211",
+    "Console log": "\\\\findTOA05.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOA06",
+    "Descrição": "TI",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.200.212",
+    "Console log": "\\\\findTOA06.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOH01",
+    "Descrição": "Horizontte, Transporte, IntTAB, TAF Futuro e Mobile",
+    "Serviços": "Horizontte",
+    "Ip Servidor": "192.168.200.198",
+    "Console log": "\\\\findTOH01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ01",
+    "Descrição": "INTTD 01 a 13 - Robo 03, 04, WORKFLOW",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.191",
+    "Console log": "\\\\findTOJ01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ01_Todos_INTTD",
+    "Descrição": "INTTD 01 a 13 - Reinicia Todos os INTTD",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.191",
+    "Console log": "\\\\findTOJ01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ02",
+    "Descrição": "INTTD 14 a 30",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.192",
+    "Console log": "\\\\findTOJ02.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ02_Todos_INTTD",
+    "Descrição": "INTTD 14 a 30 - Reinicia Todos os INTTD",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.192",
+    "Console log": "\\\\findTOJ02.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ03",
+    "Descrição": "GRVBATCH 01 a 13",
+    "Serviços": "Grvbatch",
+    "Ip Servidor": "192.168.200.193",
+    "Console log": "\\\\findTOJ03.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ04",
+    "Descrição": "GRVBATCH 15 a 30",
+    "Serviços": "Grvbatch",
+    "Ip Servidor": "192.168.200.194",
+    "Console log": "\\\\findTOJ04.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ05",
+    "Descrição": "INTTD 31 a 40",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.178",
+    "Console log": "\\\\findTOJ05.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ05_Todos_INTTD",
+    "Descrição": "INTTD 31 a 40 - Reinicia Todos os INTTD",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.200.178",
+    "Console log": "\\\\findTOJ05.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ06",
+    "Descrição": "GRVBATCH 31 a 40",
+    "Serviços": "Grvbatch",
+    "Ip Servidor": "192.168.200.179",
+    "Console log": "\\\\findTOJ06.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ51",
+    "Descrição": "Schedules de Integração VTEX",
+    "Serviços": "VTEX",
+    "Ip Servidor": "192.168.200.180",
+    "Console log": "\\\\findTOJ51.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOJ52",
+    "Descrição": "Schedules de Integração VTEX",
+    "Serviços": "VTEX",
+    "Ip Servidor": "192.168.200.199",
+    "Console log": "\\\\findTOJ52.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV01",
+    "Descrição": "01, 02, 03, 04 e 06",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.181",
+    "Console log": "\\\\findTOV01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV02",
+    "Descrição": "01, 02, 03, 04 e 06",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.182",
+    "Console log": "\\\\findTOV02.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV03",
+    "Descrição": "08, 09, 10 e 11",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.183",
+    "Console log": "\\\\findTOV03.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV04",
+    "Descrição": "08, 09, 10 e 11",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.184",
+    "Console log": "\\\\findTOV04.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV05",
+    "Descrição": "12, 13, 15, 16, 17 e 18",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.185",
+    "Console log": "\\\\findTOV05.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV06",
+    "Descrição": "12, 13, 15, 16, 17 e 18",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.186",
+    "Console log": "\\\\findTOV06.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV07",
+    "Descrição": "19, 20, 22, 23, 24, 25",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.187",
+    "Console log": "\\\\findTOV07.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV08",
+    "Descrição": "19, 20, 22, 23, 24, 25",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.188",
+    "Console log": "\\\\findTOV08.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV09",
+    "Descrição": "07, 14 e 05(cdms)",
+    "Serviços": "CD's",
+    "Ip Servidor": "192.168.200.189",
+    "Console log": "\\\\findTOv09.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV10",
+    "Descrição": "07, 14 e 05(cdms)",
+    "Serviços": "CD's",
+    "Ip Servidor": "192.168.200.190",
+    "Console log": "\\\\findTOv10.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV11",
+    "Descrição": "26, 27 e 28(GUA), 29 e 30",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.213",
+    "Console log": "\\\\findTOV11.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV12",
+    "Descrição": "26, 27 e 28(GUA), 29 e 30",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.214",
+    "Console log": "\\\\findTOV12.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV13",
+    "Descrição": "31 a 39",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.215",
+    "Console log": "\\\\findTOV13.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV14",
+    "Descrição": "31 a 39",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.216",
+    "Console log": "\\\\findTOV14.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV15",
+    "Descrição": "40",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.218",
+    "Console log": "\\\\findTOV15.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOV16",
+    "Descrição": "40",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.200.219",
+    "Console log": "\\\\findTOV16.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL01",
+    "Descrição": "01, 02, 03, 04 e 06 - Web 01",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.171",
+    "Console log": "\\\\findTOL01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL03",
+    "Descrição": "08, 09, 10 e 11 - Web 08",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.172",
+    "Console log": "\\\\findTOL03.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL05",
+    "Descrição": "12, 13, 15, 16, 17 e 18",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.173",
+    "Console log": "\\\\findTOL05.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL07",
+    "Descrição": "19, 20, 22, 23, 24, 25",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.174",
+    "Console log": "\\\\findTOL07.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL11",
+    "Descrição": "26, 27 e 28(GUA), 29 e 30",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.175",
+    "Console log": "\\\\findTOL11.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL13",
+    "Descrição": "31 a 39",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.176",
+    "Console log": "\\\\findTOL13.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOL15",
+    "Descrição": "40",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.200.231",
+    "Console log": "\\\\findTOL15.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOW01",
+    "Descrição": "Integração SiaTDxMicrosiga Síncrona - WebServices - WSTD 4101 a 4110 - Consulta Preço",
+    "Serviços": "SiaTD",
+    "Ip Servidor": "192.168.200.127",
+    "Console log": "\\\\findTOW01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOW02",
+    "Descrição": "Integração SiaTDxMicrosiga Síncrona - WebServices - WSTD 4111 a 4120",
+    "Serviços": "SiaTD",
+    "Ip Servidor": "192.168.200.128",
+    "Console log": "\\\\findTOW02.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOW03",
+    "Descrição": "Integração SiaTDxMicrosiga Síncrona - WebServices - WSTD 4122 a 4130",
+    "Serviços": "SiaTD",
+    "Ip Servidor": "192.168.200.129",
+    "Console log": "\\\\findTOW03.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOW04",
+    "Descrição": "Integração SiaTDxMicrosiga Síncrona - WebServices - WSTD 4131 a 4139",
+    "Serviços": "SiaTD",
+    "Ip Servidor": "192.168.200.134",
+    "Console log": "\\\\findTOW04.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOW51",
+    "Descrição": "Script retirado - Integração siaTDxMicrosiga Assíncrona - 4501 a 4530",
+    "Serviços": "SiaTD",
+    "Ip Servidor": "192.168.200.130",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "findTOX01",
+    "Descrição": "ADM Ecommerce - VTEX",
+    "Serviços": "VTEX",
+    "Ip Servidor": "192.168.200.140",
+    "Console log": "\\\\findTOX01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOTVSTD_CAIXAS",
+    "Descrição": "MASTER TOTVS - CAIXAS",
+    "Serviços": "",
+    "Ip Servidor": "192.168.200.227",
+    "Console log": "\\\\findTOTVSTD.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOTVSTD_ADMLOJA",
+    "Descrição": "MASTER TOTVS - ADMLOJA - CD's (Incluído | portas 3005, 3007 e 3014 apesar de ser 40xx)",
+    "Serviços": "",
+    "Ip Servidor": "192.168.200.227",
+    "Console log": "\\\\findTOTVSTD.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOTVSTD_Web",
+    "Descrição": "MASTER TOTVS - Smartclient Web",
+    "Serviços": "",
+    "Ip Servidor": "192.168.200.227",
+    "Console log": "\\\\findTOTVSTD.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOTVSTD_Corp",
+    "Descrição": "MASTER TOTVS - Corporativo (Incluído 18-05-24)",
+    "Serviços": "",
+    "Ip Servidor": "192.168.200.227",
+    "Console log": "\\\\findTOTVSTD.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTOTVSHZ",
+    "Descrição": "MASTER TOTVS - Horizontte",
+    "Serviços": "",
+    "Ip Servidor": "192.168.200.229",
+    "Console log": "\\\\findTOTVSHZ.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTSS",
+    "Descrição": "eSocial TD",
+    "Serviços": "eSocial TD",
+    "Ip Servidor": "192.168.200.35",
+    "Console log": "\\\\findTSS.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTSSHZT",
+    "Descrição": "eSocial HZT",
+    "Serviços": "eSocial HZ",
+    "Ip Servidor": "192.168.200.27",
+    "Console log": "\\\\findTSSHZT.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTSS30",
+    "Descrição": "TSS NFE TD",
+    "Serviços": "TSS",
+    "Ip Servidor": "192.168.200.8",
+    "Console log": "\\\\findTSS30.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTSS30nfce",
+    "Descrição": "TSS NFCE TD",
+    "Serviços": "TSS",
+    "Ip Servidor": "192.168.200.9",
+    "Console log": "\\\\findTSS30nfce.dt.td\\Console"
+  },
+  {
+    "Nome Script": "findTSS30HZT",
+    "Descrição": "TSS NFE NFCE HZT",
+    "Serviços": "TSS",
+    "Ip Servidor": "192.168.200.6",
+    "Console log": "\\\\findTSS30HZT.dt.td\\Console"
+  },
+  {
+    "Nome Script": "Meurh Todimo",
+    "Descrição": "MeuRH Todimo, MPC (Minha Prestação de Contas)",
+    "Serviços": "MeuRH, MPC",
+    "Ip Servidor": "192.168.200.158",
+    "Console log": "\\\\meurh.todimo.com.br\\Console (Broker)\n\\\\meurhapp1.todimo.com.br\\console (Slave)"
+  },
+  {
+    "Nome Script": "Meurh Grupo Horizontte",
+    "Descrição": "MeuRH Horizontte",
+    "Serviços": "MeuRH",
+    "Ip Servidor": "192.168.200.159",
+    "Console log": "\\\\meurh.grupohorizontte.com.br\\Console (Broker)\n\\\\meurhapp1.grupohorizontte.com.br\\console (Slave)"
+  },
+  {
+    "Nome Script": "findTOM01",
+    "Descrição": "Mobile TOTVS - Coletores",
+    "Serviços": "Mobile",
+    "Ip Servidor": "192.168.200.220",
+    "Console log": "\\\\findTOM01.dt.td\\Console"
+  },
+  {
+    "Nome Script": "PrintServersDataCenter",
+    "Descrição": "PrintServer - matsvprint02; sp3vsvprint; matvsvprintcorp",
+    "Serviços": "Print Server",
+    "Ip Servidor": "",
+    "Console log": "Não se aplica"
+  },
+  {
+    "Nome Script": "PrintServersFiliais1",
+    "Descrição": "PrintServer - Filiais com Rede de 0 a 19",
+    "Serviços": "Print Server",
+    "Ip Servidor": "",
+    "Console log": "Não se aplica"
+  },
+  {
+    "Nome Script": "PrintServersFiliais2",
+    "Descrição": "PrintServer - Filiais com Rede de 20 a 42",
+    "Serviços": "Print Server",
+    "Ip Servidor": "",
+    "Console log": "Não se aplica"
+  },
+  {
+    "Nome Script": "OT.findTOA01.dt.ot",
+    "Descrição": "Contabilidade",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.201.68",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOA02.dt.ot",
+    "Descrição": "Financeiro",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.201.69",  
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOA03.dt.ot",
+    "Descrição": "RH",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.201.70",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOA04.dt.ot",
+    "Descrição": "Compras",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.201.71",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOA06.dt.ot",
+    "Descrição": "TI",
+    "Serviços": "Coorporativo",
+    "Ip Servidor": "192.168.201.73",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOJ01.dt.ot",
+    "Descrição": "INTOT 01",
+    "Serviços": "InTTD",
+    "Ip Servidor": "192.168.201.74",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOJ02.dt.ot",
+    "Descrição": "GRVBATCH 01",
+    "Serviços": "Grvbatch",
+    "Ip Servidor": "192.168.201.75",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOV01.dt.ot",
+    "Descrição": "CBA",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.201.67",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOV02.dt.ot",
+    "Descrição": "CBA",
+    "Serviços": "Caixas",
+    "Ip Servidor": "192.168.201.83",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOL01.dt.ot",
+    "Descrição": "CBA",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.201.81",
+    "Console log": ""
+  },
+  {
+    "Nome Script":  "OT.findTOL02.dt.ot",
+    "Descrição": "CBA",
+    "Serviços": "ADM Lojas",
+    "Ip Servidor": "192.168.201.82",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOW01.dt.ot",
+    "Descrição": "Integração SiaOTxMicrosiga Síncrona - WebServices - WSOT 4101 - Consulta Preço",
+    "Serviços": "SIAOT",
+    "Ip Servidor": "192.168.201.79",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOTVS_MASTER",
+    "Descrição": "MASTER TOTVS",
+    "Serviços": "Master",
+    "Ip Servidor": "192.168.201.60",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTOTVS_MASTERWEB",
+    "Descrição": "MASTER TOTVS WEB",
+    "Serviços": "Master",
+    "Ip Servidor": "192.168.201.85",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTSSESOCIAL.dt.ot",
+    "Descrição": "eSocial",
+    "Serviços": "eSocial",
+    "Ip Servidor": "192.168.201.63",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTSSNFE.dt.ot",
+    "Descrição": "TSS NFE",
+    "Serviços": "TSS",
+    "Ip Servidor": "192.168.201.64",
+    "Console log": ""
+  },
+  {
+    "Nome Script": "OT.findTSSNFCE.dt.ot",
+    "Descrição": "TSS NFCE",
+    "Serviços": "TSS",
+    "Ip Servidor": "192.168.201.65",
+    "Console log": ""
+  }
+]
